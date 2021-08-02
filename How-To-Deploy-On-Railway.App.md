@@ -3,12 +3,12 @@ Here are simple steps you can follow to deploy the app on railway.app.
 
 1. Import this repo as private (Don't fork cause forks aren't private & we need it to be private since we are gonna put creds. in it)
 2. Upload ur credentials.json & token.pickle to this private import.
-3. Edit the authorized_chats.txt and fill chat ids and user ids , whom you wanna give access.
+3. Edit the authorized_chats.txt ,Remove the instruction line starting with # and fill chat ids and user ids , whom you wanna give access.
 Example👇
 
 ![Example](https://i.ibb.co/SKcXbrg/IMG-20210802-190202.jpg)
 
-4. Edit the drive_folder and fill drive name, dive id , index url. Give space in between and fill one per line.
+4. Edit the drive_folder, remove the instruction line starting # and fill drive name, dive id , index url. Give space in between and fill one per line.
 Example 👇
 ![Example](https://i.ibb.co/pv762MV/IMG-20210802-191025.jpg)
 
